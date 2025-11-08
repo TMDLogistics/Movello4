@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movello — Fast, Reliable Moving & Delivery Across Spain</title>
+  <meta name="description" content="Nationwide same‑day and scheduled transport across Spain. Verified drivers, photo proof of delivery, simple online booking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f7f9;--ink:#0b0f12;--muted:#6b7280;
+      --brand:#064B32;--brand-2:#02261A;--accent:#0EA596;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1140px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid #e5e7eb}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:40px;height:40px;border-radius:10px;overflow:hidden;background:#064B32;display:grid;place-items:center}
+    .logo img{width:28px;height:28px}
+    .wordmark{font-weight:800}
+    nav ul{display:flex;gap:18px;align-items:center;list-style:none;margin:0;padding:0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border-radius:12px;font-weight:700;border:1px solid #e5e7eb;background:#fff}
+    .btn.primary{background:var(--brand);color:#fff;border-color:transparent}
+    .hero{background:linear-gradient(180deg,#e6f5ef,transparent);padding:72px 0}
+    .hero h1{font-size:44px;line-height:1.05;margin:0 0 12px 0;font-weight:800;color:var(--brand-2)}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 22px 0}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+    .grid{display:grid;gap:16px}
+    @media(min-width:980px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid rgba(0,0,0,.06);box-shadow:0 1px 0 rgba(0,0,0,.05);border-radius:16px;padding:18px}
+    .section{padding:56px 0}
+    .muted{color:var(--muted)}
+    .pill{border:1px solid #e5e7eb;background:#fff;border-radius:999px;padding:8px 12px;font-weight:600;font-size:13px}
+    .areas{display:flex;gap:10px;flex-wrap:wrap}
+    .cta{background:#062f22;color:#fff;padding:28px;border-radius:16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    footer{padding:40px 0;border-top:1px solid #e5e7eb;color:#6b7280}
+    /* modal */
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:center;justify-content:center;padding:16px}
+    .modal .panel{max-width:560px;width:100%;background:#fff;border-radius:16px;padding:18px;border:1px solid rgba(0,0,0,.06)}
+    label{font-size:13px;color:#475569}
+    input,textarea,select{width:100%;padding:10px 12px;border:1px solid #e5e7eb;border-radius:12px;font:inherit;background:#fff}
+    .row{display:grid;gap:12px}
+    @media(min-width:680px){.row.cols-2{grid-template-columns:repeat(2,1fr)}}
+    .lang{font-size:12px;border:1px solid #e5e7eb;border-radius:999px;padding:6px 10px;background:#fff}
+    .hide{display:none}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#">
+      <span class="logo"><img src="./assets/logo.svg" alt="Movello logo"></span>
+      <div class="wordmark">Movello</div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services" class="muted">Services</a></li>
+        <li><a href="#areas" class="muted">Areas</a></li>
+        <li><a href="#contact" class="muted">Contact</a></li>
+        <li><a class="btn primary" id="navQuote" href="#">Get Instant Quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="grid cols-2" style="align-items:center">
+      <div>
+        <div class="pill">Nationwide • Same‑day • Scheduled</div>
+        <h1>Fast, Reliable Moving & Delivery Across Spain</h1>
+        <p>Verified drivers. Photo proof of delivery. Clear pricing. Book online in minutes.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" id="ctaQuote" href="#">Get Instant Quote</a>
+          <a class="btn" href="https://admin.movello.eu" target="_blank" rel="noopener">Admin Login</a>
+          <a class="btn" href="https://app.movello.eu" target="_blank" rel="noopener">Open Web App</a>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="min-height:260px;display:flex;align-items:center;justify-content:center">
+          <svg width="220" height="140" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="70" width="180" height="44" rx="8" fill="#e5f5ef" stroke="#bfe7d9"/>
+            <rect x="36" y="54" width="64" height="32" rx="6" fill="#d6f8ef" stroke="#b8e9dd"/>
+            <circle cx="52" cy="118" r="10" fill="#064B32"/>
+            <circle cx="170" cy="118" r="10" fill="#064B32"/>
+            <path d="M144 70h36v24h-36z" fill="#c9efe5" stroke="#b8e9dd"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <h2>What we do</h2>
+    <p class="muted">Flexible transport and moving services designed for speed, care and communication.</p>
+    <div class="grid cols-3" style="margin-top:14px">
+      <div class="card"><h3>Local / National Moves</h3><p class="muted">Studio to 2‑bed moves and intercity deliveries across Spain.</p></div>
+      <div class="card"><h3>Furniture & Appliance</h3><p class="muted">Store‑to‑home or marketplace pickups. Two‑person carry available.</p></div>
+      <div class="card"><h3>Business Courier</h3><p class="muted">Time‑critical deliveries for hotels, events and retail.</p></div>
+      <div class="card"><h3>Access Photos</h3><p class="muted">Send photos of items and access so we quote accurately first time.</p></div>
+      <div class="card"><h3>Digital Invoices</h3><p class="muted">Paperless receipts and proof‑of‑delivery photos for every job.</p></div>
+      <div class="card"><h3>Verified Drivers</h3><p class="muted">ID and insurance verified. No direct numbers shared.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="section">
+  <div class="container">
+    <h2>Service areas</h2>
+    <div class="areas" style="margin-top:10px">
+      <span class="pill">Madrid</span><span class="pill">Barcelona</span><span class="pill">Valencia</span><span class="pill">Alicante</span><span class="pill">Seville</span><span class="pill">Bilbao</span><span class="pill">Malaga</span><span class="pill">Zaragoza</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta">
+      <div style="flex:1;min-width:220px">
+        <div style="font-weight:800;font-size:18px">Ready to move?</div>
+        <div class="muted" style="color:#cfe7df">Send us your details and photos — we’ll confirm your slot today.</div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" id="ctaQuote2" href="#">Start Online Quote</a>
+        <a class="btn" href="https://app.movello.eu" target="_blank" rel="noopener">Open Web App</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Get a quote</h2>
+    <div class="grid cols-2" style="margin-top:10px;align-items:start">
+      <form id="quoteForm" class="card">
+        <div class="row cols-2">
+          <div><label>Name</label><input name="name" required placeholder="Your name"></div>
+          <div><label>Email</label><input name="email" type="email" required placeholder="you@example.com"></div>
+        </div>
+        <div class="row cols-2">
+          <div><label>Pickup</label><input name="from" placeholder="Street, town"></div>
+          <div><label>Dropoff</label><input name="to" placeholder="Street, town"></div>
+        </div>
+        <div><label>Details</label><textarea name="details" rows="4" placeholder="What are we moving? Any stairs or tight access?"></textarea></div>
+        <div class="row cols-2">
+          <div><label>Photos (Goods)</label><input type="file" name="goods" accept="image/*" multiple></div>
+          <div><label>Photos (Access)</label><input type="file" name="access" accept="image/*" multiple></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <button type="submit" class="btn primary">Send</button>
+          <button type="button" id="sendApp" class="btn">Open in App</button>
+        </div>
+        <div id="formMsg" class="muted" style="margin-top:8px"></div>
+      </form>
+      <div class="card">
+        <h3>Business details</h3>
+        <p class="muted">Hours: 10:00–18:00 (Mon–Sat)</p>
+        <p class="muted">Email: hello@movello.eu</p>
+        <p class="muted">Registered in Spain • Nationwide coverage</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Movello</div>
+    <div class="muted">Privacy • Terms • Cookies</div>
+  </div>
+</footer>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <strong>Request a Quote</strong><a id="closeModal" href="#" aria-label="Close">✕</a>
+    </div>
+    <div id="modalMount"></div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const modal = document.getElementById('modal');
+  const mount = document.getElementById('modalMount');
+  const form = document.getElementById('quoteForm');
+  function openModal(){ modal.style.display='flex'; mount.innerHTML=''; mount.appendChild(form.cloneNode(true)); }
+  function close(){ modal.style.display='none'; }
+  ['navQuote','ctaQuote','ctaQuote2'].forEach(id=>{
+    const el = document.getElementById(id); if(el) el.addEventListener('click', (e)=>{ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('closeModal').addEventListener('click', (e)=>{ e.preventDefault(); close(); });
+  modal.addEventListener('click', (e)=>{ if(e.target===modal) close(); });
+  function serialize(form){ const fd = new FormData(form); const obj={}; fd.forEach((v,k)=> obj[k]=v); return obj; }
+  document.addEventListener('submit', (e)=>{
+    if(e.target.matches('#quoteForm')){
+      e.preventDefault();
+      const data = serialize(e.target);
+      // Temporary: open email client with structured payload (until backend connected)
+      const mail = 'mailto:hello@movello.eu?subject=' + encodeURIComponent('New quote request from ' + (data.name||'')) + '&body=' + encodeURIComponent(JSON.stringify(data, null, 2));
+      window.location.href = mail;
+      const msg = e.target.querySelector('#formMsg'); if(msg) msg.textContent = 'Opening your email app… If it does not open, use the app link.';
+    }
+  });
+  document.getElementById('sendApp').addEventListener('click', ()=>{
+    window.open('https://app.movello.eu', '_blank');
+  });
+</script>
+</body>
+</html>
